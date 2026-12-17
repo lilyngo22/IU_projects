@@ -1,0 +1,96 @@
+{
+  "exp1_calibration_and_audit": {
+    "v1_audit": {
+      "v1_total_calibrated_groups": 184,
+      "v1_degenerate_v0_lt_1e3_pct": 85.44588602397766,
+      "v1_kappa_max": 1072.8220775190855,
+      "v1_sigma_max": 103.21014712979463,
+      "v1_feller_violated_pct": 59.91460009853835,
+      "v1_quantum_n_total": 18827,
+      "v1_quantum_nan_count": 461,
+      "v1_quantum_mae": 21.214564402269424,
+      "v1_quantum_rmse": 28.975205338681675
+    },
+    "v2_calibration": {
+      "v2_n_trading_days": 20,
+      "v2_n_options": 18503,
+      "v2_degenerate_v0_lt_1e3_pct": 0.0,
+      "v2_mean_price_mae": 3.07804672894376,
+      "v2_mean_price_rmse": 4.405616754783764,
+      "v2_mean_iv_mae_bps": 80.54312329635971,
+      "v2_mean_iv_rmse_bps": 130.07643161006018,
+      "v2_mean_spot_vol_pct": 11.149524424065557,
+      "v2_mean_rho": -0.5977151810108245,
+      "v2_mean_kappa": 3.525620454255577,
+      "v2_mean_sigma": 0.9813056243849422,
+      "elapsed_sec": 175.6185641549996
+    }
+  },
+  "exp2_spx_pricing_metrics": {
+    "Classical Heston-COS (Exact)": {
+      "mae_vs_market": 3.830085096107123,
+      "rmse_vs_market": 5.691613665497772,
+      "mae_vs_cos": 0.0,
+      "rmse_vs_cos": 0.0
+    },
+    "Classical Andersen QE-MC (50k)": {
+      "mae_vs_market": 3.848880618182105,
+      "rmse_vs_market": 5.818128195815072,
+      "mae_vs_cos": 0.3719070856029865,
+      "rmse_vs_cos": 0.5598803450324303
+    },
+    "Quantum COS-Exact-UCRY (7q SV)": {
+      "mae_vs_market": 3.8730589041305366,
+      "rmse_vs_market": 5.753088713255853,
+      "mae_vs_cos": 0.28229590450472614,
+      "rmse_vs_cos": 0.45258810750180894
+    },
+    "Quantum COS-Exact-UCRY + IQAE": {
+      "mae_vs_market": 4.282366071185118,
+      "rmse_vs_market": 6.233520482751001,
+      "mae_vs_cos": 1.7751452357521207,
+      "rmse_vs_cos": 2.6198699948772552
+    },
+    "Quantum COS-LAF (6q, c=0.25)": {
+      "mae_vs_market": 19.468494068630992,
+      "rmse_vs_market": 28.192161519762827,
+      "mae_vs_cos": 18.379715362854977,
+      "rmse_vs_cos": 25.404149876166272
+    },
+    "Quantum Fourier-QMCI (6q, M=16)": {
+      "mae_vs_market": 3.951435664058299,
+      "rmse_vs_market": 5.929871969745539,
+      "mae_vs_cos": 0.5095681051153592,
+      "rmse_vs_cos": 0.8323363947157085
+    },
+    "Quantum Coherent 2-Step SDE (9q)": {
+      "mae_vs_market": 11.977684321529193,
+      "rmse_vs_market": 18.96792466317201,
+      "mae_vs_cos": 10.221982045463616,
+      "rmse_vs_cos": 16.361648248609267
+    }
+  },
+  "exp3_error_decomposition": {
+    "n7_L6_disc_error": 0.3340828316679847,
+    "laf_c025_bias": 17.429119143190007,
+    "fourier_m24_bias": 0.2586941781493124
+  },
+  "exp4_convergence_slopes": {
+    "Classical MC (Antithetic QE)": -0.5537267761472432,
+    "Classical MC (Standard)": -0.574312263158131,
+    "IQAE (Grinko 2021)": -0.9268944576813932,
+    "MLAE (Suzuki 2020)": -0.9418759685958049
+  },
+  "exp5_asian_atm_row": {
+    "K": 4600.0,
+    "moneyness": 1.0013758032775464,
+    "european_cos": 130.32258062666733,
+    "european_coherent_q_sv": 148.57066254855172,
+    "asian_mc_ref": 99.57031831424541,
+    "asian_mc_se": 0.2254950757677845,
+    "asian_coherent_q_sv": 107.25262546285836,
+    "asian_coherent_q_iqae": 106.55603763793073,
+    "encoded_corr_V1_X1": -0.5401146063549911
+  },
+  "total_pipeline_seconds": 500.2984213960003
+}
