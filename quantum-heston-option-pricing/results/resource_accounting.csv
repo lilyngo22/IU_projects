@@ -1,0 +1,17 @@
+n_state_qubits,method,total_qubits,transpiled_depth,cz_gates,single_qubit_gates,estimated_t_count
+3,COS-Exact-UCRY,4,54,12,60,600
+3,COS-LAF (c=0.25),5,521,135,533,6120
+3,Fourier-QMCI (1 Harmonic),4,47,10,55,480
+4,COS-Exact-UCRY,5,116,27,115,1240
+4,COS-LAF (c=0.25),6,1485,355,1413,18720
+4,Fourier-QMCI (1 Harmonic),5,86,19,93,880
+5,COS-Exact-UCRY,6,238,58,217,2520
+5,COS-LAF (c=0.25),7,5290,1198,5452,65080
+5,Fourier-QMCI (1 Harmonic),6,165,36,162,1600
+6,COS-Exact-UCRY,7,506,121,432,5120
+6,COS-LAF (c=0.25),8,12151,2961,13564,160720
+6,Fourier-QMCI (1 Harmonic),7,316,69,304,3000
+7,COS-Exact-UCRY,8,1050,248,871,10240
+7,COS-LAF (c=0.25),9,30874,7228,34298,391680
+7,Fourier-QMCI (1 Harmonic),8,601,134,564,5680
+8,Coherent-2Step-SDE (9q),9,3097,838,3238,39840
